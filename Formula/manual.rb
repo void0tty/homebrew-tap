@@ -1,8 +1,8 @@
 class Manual < Formula
   desc "One search box for every command-line tool, with every flag explained"
   homepage "https://github.com/void0tty/manual"
-  url "https://github.com/void0tty/manual/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "5ac403d273e5165bacc0b17213be51a122022644ac268b03cb7b7e96b3ea7e87"
+  url "https://github.com/void0tty/manual/archive/refs/tags/v1.9.0.tar.gz"
+  sha256 "0ba9546bc097194181d8f8ab26c04b8b8e80253cff49c16a9deebd92e035378b"
   license "MIT"
 
   depends_on "fzf"
